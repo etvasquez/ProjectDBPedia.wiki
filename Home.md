@@ -12,7 +12,8 @@ En la Figura 1 se muestra con creación de un nuevo cliente http que realiza la 
 
 **Figura 1**. Conexión DBpedia
 
-2.2.	Consultas SPARQL
+### 2.2.	Consultas SPARQL
+
 Las consultas se las realizo utilizando el formato SPARQL, en total fueron tres consultas que se ejecutaron para el proyecto. 
 La primera consulta que se presenta en la Figura 2 obtiene los primeros 500 nombres y uris de los primeros 500 animales mamíferos, además se establece un filtro que devuelve solo los nombres que tengan idioma español.
 
